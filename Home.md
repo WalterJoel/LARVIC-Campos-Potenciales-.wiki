@@ -1,7 +1,7 @@
 Welcome to the LARVIC-Campos-Potenciales- wiki!
 
 
-** We want to reach this conference: **
+**We want to reach this conference:**
 * http://www.araa.asn.au/conferences/acra-2016/
 
 **Project' Gantt:**
